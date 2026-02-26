@@ -29,4 +29,4 @@ EXPOSE 7860
 
 WORKDIR /data
 
-CMD ["n8n", "start", "--port=7860"]
+CMD ["n8n", "start", "--port=8080"]
